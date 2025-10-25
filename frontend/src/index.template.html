@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Gofra Market</title>
+    <script>
+      ;(function () {
+        if (typeof process === 'undefined') {
+          window.process = { env: { NODE_ENV: 'production' } };
+        }
+        window.__API_URL__ = window.__API_URL__ || null;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="q-app"></div>
+  </body>
+</html>
